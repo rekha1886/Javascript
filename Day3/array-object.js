@@ -34,7 +34,7 @@
 // }
 
 
-//sir
+//sir 
 function print(num){
     console.log("Welcome")
     for(let i=1;i<15;i++){
